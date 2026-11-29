@@ -1,6 +1,6 @@
 name = "SchedNEM"
 uuid = "608957f4-5792-4b67-ab68-b9ace5c79cbf"
-version = "0.1.0"
+version = "0.1.1"
 authors = ["Tim Kopka <tim.kopka@student.unimelb.edu.au> and contributors"]
 
 [deps]
@@ -19,7 +19,7 @@ Tables = "bd369af6-aec1-5ad0-b16a-f7cc5008161c"
 
 [sources]
 PISP = {rev = "v0.1.0", url = "https://github.com/ARPST-UniMelb/ParseISP.jl"}
-PRASNEM = {rev = "v0.1.0", url = "https://github.com/ARPST-UniMelb/PRASNEM.jl"}
+PRASNEM = {rev = "v0.1.1", url = "https://github.com/ARPST-UniMelb/PRASNEM.jl"}
 
 [compat]
 CSV = "0.10.15"
