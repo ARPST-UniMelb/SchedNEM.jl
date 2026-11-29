@@ -18,12 +18,18 @@ The implementation for the rolling horizon optimisation is based on the JuMP tut
 
 > [!NOTE]
 > Functions are not exported, i.e. call them fully qualified as `SchedNEM.function_name()`.
+> If you are using this or the related repositories for your work, please cite the final report of AR-PST Stage 5:
+> 
+> T. Kopka, M. Yasirroni, P. Apablaza, B. Moya, S. Mhanna, and P. Mancarella, “Resource Adequacy, Risk, and Resilience in Low-Carbon Energy System Planning: Methods, Tools, and Metrics,” Australian Research in Power Systems Transition (AR-PST), Jun. 2026. [Online]. Available: https://www.csiro.au/en/research/technology-space/energy/Electricity-transition/AR-PST/Stage-5
+
+> [!CAUTION]
+> The current release is fully functional and has been extensively tested; however, bugs or other issues may still arise. We would greatly appreciate any feedback or bug reports submitted via https://github.com/ARPST-UniMelb/SchedNEM.jl/issues 
 
 ## Getting Started
 
 Clone the repository by executing the following function
 ```sh
-git clone "https://github.com/tim-powersystems/SchedNEM.jl"
+git clone "https://github.com/ARPST-UniMelb/SchedNEM.jl"
 ```
 
 Then start a Julia REPL within the folder and activate and instantiate the local environment:
